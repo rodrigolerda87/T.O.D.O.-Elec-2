@@ -1,5 +1,5 @@
 {
-  "verificadoEn": "2026-12-24T19:18:29.942Z",
+  "verificadoEn": "2026-12-25T19:07:01.002Z",
   "fuente": "https://aaieric.org.ar/costos-mano-de-obra",
   "periodoDetectado": "Noviembre 2026",
   "precios": {
@@ -104,6 +104,6 @@
     "subterraneo-piso",
     "aplique-simple"
   ],
-  "huboError": false,
-  "mensajeError": null
+  "huboError": true,
+  "mensajeError": "HTTP 403 al pedir https://aaieric.org.ar/costos-mano-de-obra"
 }
